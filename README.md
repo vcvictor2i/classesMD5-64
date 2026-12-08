@@ -1,18 +1,9 @@
-classesMD5-64
-=============
+# FASHION ERP SUITE (premium_erp_moda)
+ERP de moda, calzado y accesorios. Laravel + MySQL 8 + Bootstrap 5.
 
-Extract classes.dex from apk and returns base64 MD5 raw encoded
+## Inicio
+1. `crear_bd.bat` -> crea la base `premium_erp_moda` (localhost:3306, root).
+2. `instalar_backend.bat` -> instala Laravel en `backend/` y migra.
+3. `iniciar.bat` -> http://127.0.0.1:8071
 
-Very useful when you need classes.dex md5 raw hash, encoded with base64 for token generation in WhatsApp.
-
-**Usage:**
-
-```
-classes.exe file.apk
-```
-
-If you are a Linux/macOS user, you can use the python script: [dexMD5.py](https://github.com/mgp25/classesMD5-64/blob/master/dexMD5.py)
-
-### Releases
-
-[Download](https://github.com/mgp25/classesMD5-64/releases)
+Plan completo: `docs/FASHION_ERP_SUITE_Plan_Maestro.md`

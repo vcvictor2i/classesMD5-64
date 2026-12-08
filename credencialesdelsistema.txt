@@ -1,0 +1,54 @@
+==============================================================
+ FASHION ERP SUITE - CREDENCIALES DEL SISTEMA
+ (datos de demostración / desarrollo)
+==============================================================
+
+URL DEL SISTEMA
+  Inicio de sesión : http://127.0.0.1:8071/login
+  (se inicia con iniciar.bat)
+
+--------------------------------------------------------------
+1) ADMINISTRADOR DE LA EMPRESA (Boutique Demo)
+--------------------------------------------------------------
+  Usuario : admin@premium.local
+  Clave   : Demo1234!
+  Entra a : panel de la empresa (ventas, inventario, SUNAT, etc.)
+  Rol     : Administrador (acceso total a la empresa)
+
+--------------------------------------------------------------
+2) SUPER ADMINISTRADOR SaaS (plataforma)
+--------------------------------------------------------------
+  Usuario : superadmin@premium.local
+  Clave   : Demo1234!
+  Entra a : consola SaaS  http://127.0.0.1:8071/saas
+  Gestiona: empresas, planes, suscripciones, facturación,
+            auditoría global, SUNAT y sistema.
+  Si no puede ingresar, ejecutar crear_superadmin.bat
+
+--------------------------------------------------------------
+3) BASE DE DATOS (MySQL)
+--------------------------------------------------------------
+  Servidor : 127.0.0.1
+  Puerto   : 3306
+  Base     : premium_erp_moda
+  Usuario  : root
+  Clave    : (vacía)
+
+--------------------------------------------------------------
+4) FACTURACIÓN ELECTRÓNICA SUNAT - ambiente de pruebas (Beta)
+--------------------------------------------------------------
+  Usuario SOL : MODDATOS
+  Clave SOL   : moddatos
+  Se configuran en: Finanzas > Config. SUNAT y series
+  (en producción se usan el RUC, usuario SOL secundario y
+   certificado digital reales de la empresa)
+
+--------------------------------------------------------------
+NOTAS DE SEGURIDAD
+--------------------------------------------------------------
+  - Cambie TODAS las claves antes de usar el sistema con datos
+    reales o publicarlo en un servidor.
+  - Las empresas nuevas creadas desde la consola SaaS reciben
+    una clave temporal que se muestra una sola vez al crearlas.
+  - No comparta este archivo. Guárdelo en un lugar seguro.
+==============================================================
